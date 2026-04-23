@@ -1,0 +1,41 @@
+name: Conceptual feedback
+description: An explanation didn't land, a claim feels wrong, or a concept needs more (or less) context.
+title: "[Concept] "
+labels: ["conceptual"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Conceptual feedback is especially welcome — the hardest thing to spot
+        as an author is an explanation that makes perfect sense to someone
+        who already knows the material. Tell me where you got stuck or what
+        didn't sit right.
+  - type: input
+    id: chapter
+    attributes:
+      label: Chapter or appendix
+      placeholder: "Chapter 8: Bayesian Inference"
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Section or concept
+      description: A section heading, a callout, or a concept name.
+      placeholder: 'Section "Posterior predictive checks" (or: Author''s Note on priors)'
+    validations:
+      required: true
+  - type: textarea
+    id: feedback
+    attributes:
+      label: What didn't land?
+      description: Where did you get stuck? What seemed wrong, underexplained, or overexplained?
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Your background (optional)
+      description: Briefly — it helps calibrate. e.g., "ten years in backend, new to statistics."
+    validations:
+      required: false

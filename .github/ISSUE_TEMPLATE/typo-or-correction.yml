@@ -1,0 +1,38 @@
+name: Typo or small correction
+description: Something small is wrong — a typo, a broken link, a formatting glitch.
+title: "[Typo] "
+labels: ["typo"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for flagging this. The more precise the location, the faster it's fixed.
+  - type: input
+    id: chapter
+    attributes:
+      label: Chapter or appendix
+      description: 'e.g., "Chapter 5: Hypothesis Testing" or "Appendix A".'
+      placeholder: "Chapter 5: Hypothesis Testing"
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Location within the chapter
+      description: A section heading, a code block label, or a quoted sentence.
+      placeholder: 'Section "One-sample t-tests", first paragraph'
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What's wrong?
+      description: A one-line description is usually enough for a typo.
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggested fix (optional)
+    validations:
+      required: false

@@ -1,0 +1,48 @@
+name: Incorrect code or maths
+description: A code block doesn't run, a formula is wrong, or the output doesn't match what the text claims.
+title: "[Code/Maths] "
+labels: ["code-or-maths"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for digging into the mechanics. A paste of what you ran and what
+        you saw is enormously helpful — the more concrete, the better.
+  - type: input
+    id: chapter
+    attributes:
+      label: Chapter or appendix
+      description: 'e.g., "Chapter 9: Linear Regression".'
+      placeholder: "Chapter 9: Linear Regression"
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Code block label or section
+      description: If the code block has a `#| label:`, include it. Otherwise quote the heading.
+      placeholder: 'label: residuals-plot (or: Section "Diagnostics")'
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What went wrong?
+      description: What did you expect? What did you see? Include tracebacks, wrong numbers, broken plots.
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment (optional)
+      description: Python version, and relevant library versions if you suspect they matter.
+      placeholder: "Python 3.11, numpy 2.0.1, scikit-learn 1.5.0"
+    validations:
+      required: false
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggested fix (optional)
+    validations:
+      required: false

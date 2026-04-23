@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Ask a question about the material
+    url: https://github.com/accuser/thinking-in-uncertainty-book/discussions/categories/q-a
+    about: Use Discussions for questions — other readers can answer too.
+  - name: Share something you've built
+    url: https://github.com/accuser/thinking-in-uncertainty-book/discussions/categories/show-and-tell
+    about: Post a notebook, blog post, or project that builds on the book.
+  - name: Suggest a topic or chapter
+    url: https://github.com/accuser/thinking-in-uncertainty-book/discussions/categories/ideas
+    about: Ideas for what the book could cover next belong in Discussions.
